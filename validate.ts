@@ -1,4 +1,5 @@
 // Validation helpers for the Boost X entry manifest.
+// Rules: 1-4 entries, each an https x.com status URL, no duplicates.
 export interface PostManifest {
   posts: string[];
 }
